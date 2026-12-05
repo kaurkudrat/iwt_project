@@ -49,4 +49,4 @@ Heartsnhands – Handmade with Heart
 
 ---
 
-Heartsnhands – Gifts That Bloom Forever, Crafted Just for You. 🌸[cite: 1]
+Heartsnhands – Gifts That Bloom Forever, Crafted Just for You. 🌸
